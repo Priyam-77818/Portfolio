@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style-new.css">
+  <title>Priyam Pinki — Full Stack Developer</title>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">PP<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-btn" id="theme-btn" aria-label="Toggle theme">
+          <i class="ri-moon-line" id="theme-icon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-text">
+        <p class="hero-greeting"><span class="dot"></span> Available for opportunities</p>
+        <h1 class="hero-name">Hi, I'm <span class="gradient-text">Priyam Pinki</span></h1>
+        <h2 class="hero-role">Full Stack Developer <span class="cursor">|</span></h2>
+        <p class="hero-desc">
+          3rd-year IT student at IIIT Una. I build full-stack web apps, solve real-world problems, and love turning ideas into clean, working code.
+        </p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">680+</span>
+            <span class="stat-label">Problems Solved</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">3</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">7.36</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+        </div>
+        <div class="hero-btns">
+          <a href="assets/pdf/priyam_resume.pdf" download class="btn-primary">
+            <i class="ri-download-2-line"></i> Download CV
+          </a>
+          <a href="#projects" class="btn-outline">View Projects</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+          <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+          <a href="mailto:pinkipriyam8@gmail.com" aria-label="Email"><i class="ri-mail-fill"></i></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="img-ring">
+          <img src="assets/img/myphoto.jpeg" alt="Priyam Pinki" class="profile-img" />
+        </div>
+        <div class="floating-badge badge-1">
+          <i class="ri-code-s-slash-line"></i> MERN Stack
+        </div>
+        <div class="floating-badge badge-2">
+          <i class="ri-sparkling-line"></i> AI/LLM
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-info">
+          <p>I'm <strong>Priyam Pinki</strong>, a passionate Full Stack Developer currently pursuing B.Tech in Information Technology at the Indian Institute of Information Technology, Una (2023–2027).</p>
+          <p>I love building scalable web applications using the MERN stack, integrating AI capabilities, and solving competitive programming problems. I've solved <strong>680+ problems</strong> across coding platforms and completed the MERN Full Stack Development Course on Udemy.</p>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="ri-map-pin-line"></i>
+              <span>Madhubani, Bihar</span>
+            </div>
+            <div class="detail-item">
+              <i class="ri-mail-line"></i>
+              <span>pinkipriyam8@gmail.com</span>
+            </div>
+            <div class="detail-item">
+              <i class="ri-phone-line"></i>
+              <span>+91 7781866971</span>
+            </div>
+            <div class="detail-item">
+              <i class="ri-graduation-cap-line"></i>
+              <span>IIIT Una — B.Tech IT</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-tech">
+          <h3>Tech Stack</h3>
+          <div class="tech-tags">
+            <span>JavaScript</span><span>React.js</span><span>Node.js</span>
+            <span>Express.js</span><span>MongoDB</span><span>MySQL</span>
+            <span>Python</span><span>C++</span><span>Tailwind CSS</span>
+            <span>HTML5/CSS3</span><span>Git</span><span>Gemini API</span>
+            <span>Socket.io</span><span>JWT</span><span>REST APIs</span>
+            <span>Figma</span><span>VS Code</span><span>Postman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">What I Work With</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ri-reactjs-line"></i></div>
+          <h3>React.js</h3>
+          <p>Component-based UIs, state management, REST API integration, and responsive frontends.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+          <span class="skill-pct">78%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ri-javascript-line"></i></div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, async/await, dynamic UI logic, and logic-driven web applications.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ri-server-line"></i></div>
+          <h3>Node.js & Express</h3>
+          <p>RESTful APIs, JWT authentication, middleware, and server-side logic with Express.js.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ri-database-2-line"></i></div>
+          <h3>MongoDB & SQL</h3>
+          <p>Data modelling, aggregation pipelines, MySQL/PostgreSQL queries and DB management.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+          <span class="skill-pct">72%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ri-code-line"></i></div>
+          <h3>Python & C++</h3>
+          <p>Solved 680+ competitive programming problems; scripting and automation tasks.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ri-layout-line"></i></div>
+          <h3>Tailwind & HTML5</h3>
+          <p>Responsive, accessible web interfaces using HTML5, CSS3, and Tailwind CSS framework.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">Things I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-img">
+            <img src="assets/img/project1.jpeg" alt="InterviewAI" />
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class="ri-external-link-line"></i> Live Demo</a>
+              <a href="#" class="overlay-btn"><i class="ri-github-fill"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">MERN · Gemini API · LLM</span>
+            <h3>InterviewAI</h3>
+            <p>AI Interview Preparation Platform. Built a Generative AI platform using Google Gemini LLM with structured output to generate personalized interview questions, skill gap analysis, and adaptive prep roadmaps. Includes AI answer scoring and NLP-based resume parsing.</p>
+            <div class="project-stack">
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>Gemini API</span><span>JWT</span>
+            </div>
+            <span class="project-date">Jan 2026 – Present</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <img src="assets/img/project2.jpg" alt="QuickBite" />
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class="ri-external-link-line"></i> Live Demo</a>
+              <a href="#" class="overlay-btn"><i class="ri-github-fill"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">MERN · Socket.io · JWT</span>
+            <h3>QuickBite</h3>
+            <p>Full-stack food delivery platform with role-based auth (Customer, Owner, Delivery Boy), real-time order tracking via Socket.io, and city-based filtering using Geoapify API. Deployed on Vercel & Render.</p>
+            <div class="project-stack">
+              <span>React</span><span>Express</span><span>MongoDB</span><span>Socket.io</span>
+            </div>
+            <span class="project-date">Jul 2025 – Dec 2025</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <img src="assets/img/project3.jpeg" alt="ProjectHub" />
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class="ri-external-link-line"></i> Live Demo</a>
+              <a href="#" class="overlay-btn"><i class="ri-github-fill"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">MERN · LLM · REST APIs</span>
+            <h3>ProjectHub</h3>
+            <p>College Project Management System supporting 2000+ concurrent students. Features project submission, categorization, search, AI-powered summarization, and a responsive React dashboard for efficient project management.</p>
+            <div class="project-stack">
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>LLM APIs</span>
+            </div>
+            <span class="project-date">Jan 2025 – Jul 2025</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section class="resume section" id="resume">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Resume</span>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+      <div class="resume-grid">
+
+        <div class="resume-col">
+          <h3 class="resume-col-title"><i class="ri-graduation-cap-line"></i> Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2023 – 2027</span>
+                <h4>B.Tech — Information Technology</h4>
+                <p class="timeline-org">Indian Institute of Information Technology, Una</p>
+                <p>CGPA: 7.36 (Current). Coursework: DSA, DBMS, OS, Web Dev, Software Engineering.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2022 — 78.2%</span>
+                <h4>Senior Secondary (Class 12)</h4>
+                <p class="timeline-org">CBSE Board</p>
+                <p>Physics, Chemistry, Mathematics & Computer Science.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2020 — 83.2%</span>
+                <h4>Secondary (Class 10)</h4>
+                <p class="timeline-org">CBSE Board</p>
+                <p>Strong foundation in Science, Mathematics, and English.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="resume-col">
+          <h3 class="resume-col-title"><i class="ri-team-line"></i> Positions of Responsibility</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Jan 2024 – Feb 2025</span>
+                <h4>Head of Public Relations</h4>
+                <p class="timeline-org">EPMOC Club, IIIT Una</p>
+                <p>Organized major college events like Convocation and Holi celebration as PR Head.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">March 2025 – Present</span>
+                <h4>Member — EPMOC Club</h4>
+                <p class="timeline-org">Event Management & Planning Club, IIIT Una</p>
+                <p>Organizing cultural & technical events including No Scope and college fests.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Sep 2023 – Present</span>
+                <h4>Member — piXcel Photography Club</h4>
+                <p class="timeline-org">IIIT Una</p>
+                <p>Event coverage, campus photography, and creative visual storytelling.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="achievements-row">
+        <h3 class="resume-col-title"><i class="ri-trophy-line"></i> Achievements</h3>
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <i class="ri-code-box-line"></i>
+            <div>
+              <h4>680+ Problems Solved</h4>
+              <p>Across major competitive programming platforms — Codelio Profile</p>
+            </div>
+          </div>
+          <div class="achievement-card">
+            <i class="ri-book-open-line"></i>
+            <div>
+              <h4>MERN Full Stack Course</h4>
+              <p>Completed on Udemy — Instructor: Brad Traversy (2025)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="resume-download">
+        <a href="assets/pdf/priyam_resume.pdf" download class="btn-primary">
+          <i class="ri-download-2-line"></i> Download Full Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">I'm open to internships, collaborations, and exciting projects. Feel free to reach out!</p>
+          <div class="contact-items">
+            <a href="mailto:pinkipriyam8@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="ri-mail-line"></i></div>
+              <div>
+                <span>Email</span>
+                <strong>pinkipriyam8@gmail.com</strong>
+              </div>
+            </a>
+            <a href="tel:+917781866971" class="contact-item">
+              <div class="contact-icon"><i class="ri-phone-line"></i></div>
+              <div>
+                <span>Phone</span>
+                <strong>+91 7781866971</strong>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="ri-map-pin-line"></i></div>
+              <div>
+                <span>Location</span>
+                <strong>Madhubani, Bihar</strong>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/" target="_blank"><i class="ri-github-fill"></i></a>
+            <a href="https://linkedin.com/" target="_blank"><i class="ri-linkedin-fill"></i></a>
+            <a href="https://x.com/" target="_blank"><i class="ri-twitter-x-fill"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name</label>
+              <input type="text" id="fname" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">
+            <i class="ri-send-plane-line"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-logo">PP<span>.</span></p>
+      <p>© 2025 Priyam Pinki. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/portfolio.js"></script>
+</body>
+</html>
